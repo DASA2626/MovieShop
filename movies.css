@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  height: 200vh;
+}
+
+
+title {
+  display: grid;
+ justify-content: center;
+ align-items: center;
+}
+.sort-dir{
+  border-collapse:collapse;
+  width: 70%;
+  margin: 50px;
+
+
+}
+.stars{
+  position: relative;
+  align-items: end;
+ 
+}
+
+table {
+  border-collapse:collapse;
+  width: 70%;
+  margin: 50px;
+  
+  
+}
+
+th,
+td {
+
+  border: 1px solid #444;
+  padding: 8px;
+  text-align: start;
+}
+
+th {
+  background-color: #333;
+  color: black;
+}
+
+
+.btn-add {
+  position: absolute;
+  bottom: 400px;
+  left:  60px;
+  border-radius: 70px;
+  background-color: purple;
+ 
+}
+
+.btn-page{
+  position: absolute;
+  bottom: 400px;
+  right: 280px;
+  border-radius: 70px;
+  background-color: green;
+ 
+}
+th {
+  background-color: rgb(230, 224, 224);
+}
+
+
+.btn-colse{
+ position: relative;
+ align-items: center;
+  justify-self: start;
+
+}
+
+.details {
+
+  background-color: rgb(36, 182, 231);
+
+}
+
+.update {
+
+  background-color: rgb(240, 218, 19);
+
+}
+
+
+.delete {
+
+  background-color: orange;
+
+}
+
+
+
+img {
+  width: 50px;
+  height: auto;
+  color: yellow;
+}
+

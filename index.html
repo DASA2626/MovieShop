@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="movies.css">
+ 
+
+
+    <title>Movie Shop</title>
+  </head>
+  <body onload = "onInit()">
+
+    <h1> Movie Shop</h1>
+
+    <section>
+     <fieldset class="sort-dir">
+      <legend>filter & Sorting</legend>
+         <input class="input-search" oninput="onFilterSearch()" type="text" placeholder="Search Movie">
+         <button class="search" onclick="onClearFilter(this)">Clear</button></input>
+     
+         <select class="stars" onchange="onSetFilterBy()">
+          <option value="0" > Rating Stars </option>
+          <option value="1">⭐</option>
+          <option value="2">⭐⭐</option>
+          <option value="3">⭐⭐⭐</option>
+          <option value="4">⭐⭐⭐⭐</option>
+          <option value="5">⭐⭐⭐⭐⭐</option>
+         </select>
+         <label class="Desc-title">
+Descending
+<input class="sort-desc" type="checkbox" oninput="onSetSortBy()" />
+</label>
+</fieldset>
+</section>
+
+    <div class="add-movie"> 
+      <button onclick="onAddMovie(this)" class="btn-add" > Add Movie </button>   
+    </div>
+    <div class="page-movie"> 
+      <button onclick="onNextPage(this)" class="btn-page" > Next Page </button>   
+    </div>
+
+    <dialog class="movie-add">
+  <form method="dialog">
+    TitleMovie:<input class="newMovieTitle" type="text"  > 
+    PriceMovie:<input class="newMoviePrice" type="number"  > 
+    <button onclick="onNewMovie()">Save</button>
+  </form>
+</dialog>
+  
+   <table >
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Price</th>
+      <th>Rating</th>
+      <th>Action</th>
+      
+    </tr>
+  </thead>
+    <tbody class="movies-container">
+  </tbody>
+</table>
+</dialog>
+
+
+
+<dialog class="movie-price">
+  <form method="dialog">
+    <!-- <input class ="price-input" type="number"  placeholder="New price for movie"> -->
+    MoviePrice:<input class ="price-input" type="number"  > 
+     <!-- MovieTitle:<input  class ="title-input" type="text"  >  -->
+    <button onclick="onSaveMovie()">Update</button>
+  </form>
+</dialog>
+
+<dialog class="movie-details">
+  <form method="dialog">
+  <img src="" alt=""  >
+  <pre></pre>
+  <section></section>
+    <button class="btn-colse">X</button>
+  </form>
+</dialog>
+
+
+
+   <script src="storage.service.js"></script>
+    <script src="util.service.js"></script>
+    <script src="movie.controller.js"></script>
+    <script src="movie.service.js"></script>
+
+
+
+    <div></div>
+
+  </body>
+</html>
